@@ -1,4 +1,3 @@
-Welcome to the anger-management-system wiki!
-
-
-ああああ
+１
+２
+３
